@@ -215,6 +215,22 @@ export const projects = [
     iconLists: ["/html-5.svg", "/scss.svg", "/javascript.svg", "/laravel.svg", "/figma.svg"],
     link: "https://amdream.us/en",
   },
+  {
+    id: 19,
+    title: "Sealender",
+    des: "The Sealander website showcases a unique amphibious camper that combines a lightweight trailer with a small boat. The main goal is to highlight its versatility, convey the sense of adventure, and provide clear information for users. Sealander allows travelers to move seamlessly from road to water, offering comfort, mobility, and a compact design for both land and water experiences.",
+    img: "/portfolio/sealender.png",
+    iconLists: ["/html-5.svg", "/scss.svg", "/javascript.svg", "/wordpress.svg", "/woocommerce.svg", "/figma.svg"],
+    link: "http://sealander.de/",
+  },
+  {
+    id: 20,
+    title: "Manzaro",
+    des: "The Manzaro website presents a Ukrainian exporter and supplier specializing in high‑quality food products. The main goal is to highlight their range of goods — from sunflower oil to flour and other groceries — while conveying trust, global reach, and commitment to quality. Manzaro stands as a bridge between Ukrainian agriculture and international markets, offering natural, certified, GMO‑free products for clients worldwide.",
+    img: "/portfolio/manzaro.png",
+    iconLists: ["/html-5.svg", "/scss.svg", "/javascript.svg", "/wordpress.svg", "/woocommerce.svg", "/figma.svg"],
+    link: "https://www.manzaro.com/",
+  },
 ];
 
 export const testimonials = [
